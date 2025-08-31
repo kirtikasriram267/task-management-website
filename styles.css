@@ -1,0 +1,21 @@
+:root{
+--bg:#f6f7fb;
+--card:#fff;
+--muted:#6b7280;
+--accent:#3b82f6;
+}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;background:var(--bg);margin:0;padding:20px}
+.container{max-width:720px;margin:0 auto}
+h1{text-align:center}
+#task-form{display:flex;gap:8px;margin-bottom:16px}
+#task-form input{flex:1;padding:10px;border:1px solid #e5e7eb;border-radius:6px}
+#task-form button{padding:10px 14px;border:none;background:var(--accent);color:#fff;border-radius:6px}
+.task{background:var(--card);padding:12px;border-radius:8px;margin-bottom:10px;display:flex;align-items:center;gap:12px;box-shadow:0 1px 3px rgba(16,24,40,0.05)}
+.task .meta{flex:1}
+.task .meta h3{margin:0;font-size:16px}
+.task .meta p{margin:6px 0 0;color:var(--muted);font-size:13px}
+.task .actions{display:flex;gap:8px}
+.btn{padding:6px 8px;border-radius:6px;border:1px solid #e5e7eb;background:#fff;cursor:pointer}
+.btn.danger{border-color:#f87171}
+.completed h3{text-decoration:line-through;color:#6b7280}
